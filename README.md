@@ -1,46 +1,114 @@
-# 👋 Привет, я Денис Сидоров — Frontend Developer
+# 👋 Привет! Я Денис — Frontend Developer
 
-**Middle+ | React / Next.js / TypeScript | SSR & SEO | Чистая архитектура**
+**React · Next.js · TypeScript · Архитектура · Производительность**
 
----
+Frontend-разработчик с **4+ годами коммерческого опыта**. Разрабатываю веб-приложения, от корпоративных интерфейсов и внутренних систем до SSR-продуктов с высокими требованиями к производительности.
 
-## 🔹 О себе
-Frontend-разработчик с 4 годами опыта. Создаю производительные SSR/SSG-приложения с SEO, чистой архитектурой и строгой типизацией.  
-Повышал скорость и стабильность корпоративных сервисов, создавал UI-библиотеки и кастомные решения для масштабных проектов.
+Мне интересны не только реализация интерфейсов по макетам, но и архитектура, управление состоянием, качество кода и развитие существующих продуктов.
 
-📫 **Связаться:** [Email](mailto:anflame@mail.ru) | [Telegram](https://t.me/anflame)
+📫 **Связаться:** [Telegram](https://t.me/anflame) · [Email](mailto:anflame@mail.ru)
 
 ---
 
-## 🔹 Навыки
-**Frontend:** ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
-**State & Data:** ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white) ![MobX](https://img.shields.io/badge/MobX-FF4584?style=for-the-badge&logo=mobx&logoColor=white) ![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=for-the-badge)  
-**Tools & Testing:** ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white) ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white) ![RTL](https://img.shields.io/badge/React%20Testing%20Library-FF4154?style=for-the-badge)
+## 🛠️ Технологии
 
-**SEO & SSR:** динамические маршруты, Open Graph, meta-теги
+**Основной стек**
 
----
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-## 🔹 Опыт работы
-**АО ГНИВЦ | Frontend Developer (2024 — 2025)**
-- Разработка корпоративных сайтов на GatsbyJS/Next.js + Strapi: SEO, lazy-loading, srcSet, Lighthouse 95–98
-- UI-библиотеки, Storybook, кастомные upload-провайдеры для Strapi (Sharp/WebP)
-- WebSocket, Node.js утилиты (AST-парсинг), безопасность (CSRF, токены, HTTP заголовки)
+**Состояние и работа с данными**
 
-**FrameWork Team | Frontend Developer (2022 — 2024)**
-- Онлайн-платформа Банка: TypeScript, React Query, UI-kit на MUI
-- Сервис планирования мероприятий: SSR/SSG страниц, i18n, Storybook, пагинация, ленивый загруз
+TanStack Query / React Query · Redux Toolkit · RTK Query · MobX · REST API · WebSocket
 
----
+**UI и формы**
 
-## 🔹 Проект-портфолио
-### 🚀 [KnowMe — Платформа обмена знаниями](https://github.com/Anflame/know-me)
-- Поиск/фильтрация менторов, категории, профиль, авторизация/регистрация, чат
-- Демонстрирует SSR, SEO, feature-oriented архитектуру и строгую типизацию
-- Архитектура и UX спроектированы с учётом расширяемости и готовности к реальному backend
-- **Стек:** Next.js, React, TypeScript, MUI + Emotion, React Query, React Hook Form, Yup
+Tailwind CSS · SCSS · MUI · shadcn/ui · React Hook Form · Zod · Storybook
+
+**Инструменты и инфраструктура**
+
+Node.js · Vite · Webpack · Docker · Nginx · CI/CD · Jest · React Testing Library
 
 ---
 
-## 🔹 Сертификаты
-- Минцифры: подтверждённый навык JS и HTML
+## 💻 Чем занимался
+
+### Архитектура и сложные интерфейсы
+
+- Проектирование модульной frontend-архитектуры с разделением ответственности между UI, бизнес-логикой и API.
+- Разработка сложных форм с динамическими зависимостями, серверной валидацией и многошаговыми сценариями.
+- Виртуализация списков, оптимизация рендеринга и работа с большими объёмами данных.
+- Развитие UI-библиотек и переиспользуемых компонентов.
+
+### Производительность и веб-платформа
+
+- Оптимизация SSR/SSG-приложений, загрузки ресурсов и клиентского JavaScript.
+- Анализ Lighthouse и Core Web Vitals.
+- SEO, семантическая вёрстка и доступность интерфейсов.
+- Работа с CSP, CSRF, авторизацией и безопасностью веб-приложений.
+
+### Инженерные процессы
+
+- Рефакторинг существующих приложений и модернизация технологического стека.
+- Code review, декомпозиция, оценка и планирование задач.
+- Тестирование компонентов и бизнес-логики.
+- Работа с CI/CD и инфраструктурой frontend-проектов.
+- Использование AI-агентов для анализа кодовой базы, разработки и рефакторинга с контролем архитектуры и результата.
+
+---
+
+## 🏢 Коммерческий опыт
+
+### АО ГНИВЦ · Frontend Developer
+*2024–2025*
+
+- Разрабатывал корпоративные интерфейсы на React и TypeScript.
+- Участвовал в миграции сборки с Webpack на Vite.
+- Развивал компонентную библиотеку и Storybook.
+- Работал с WebSocket и авторизацией.
+- Разрабатывал корпоративные сайты на Gatsby и Strapi с упором на SSG, SEO и оптимизацию изображений.
+- Создавал Node.js-утилиты для анализа и преобразования кода с использованием Babel AST.
+
+### Framework Team · Frontend Developer
+*2022–2024*
+
+- Разрабатывал интерфейсы банковской платформы на React и TypeScript.
+- Работал с React Query, Redux и MUI.
+- Реализовывал виртуализированные списки и интерфейсы обработки данных.
+- Участвовал в развитии Next.js-приложения с SSR/SSG/ISR, локализацией и SEO.
+- Занимался рефакторингом, компонентами и интеграциями с API.
+
+---
+
+## 🚀 Проект: KnowMe
+
+### [KnowMe — Frontend Engineering Case Study](https://github.com/Anflame/know-me)
+
+Демонстрационный проект на Next.js, ориентированный на архитектуру, тестируемость и работу с серверными данными.
+
+**Что реализовано:**
+
+- Feature-oriented архитектура без избыточного усложнения.
+- Разделение UI, бизнес-логики, API и серверного слоя.
+- Поиск и фильтрация, профили пользователей, формы авторизации.
+- Эмуляция backend через Next.js API Routes.
+- React Query для работы с серверным состоянием.
+- Unit- и integration-тесты на Jest и React Testing Library.
+
+**Тестирование:** 68 тестов в 24 наборах; покрытие строк — 100% по данным проекта.
+
+**Стек:** Next.js, React, TypeScript, React Query, MUI, React Hook Form, Yup, Jest, RTL.
+
+[Исходный код](https://github.com/Anflame/know-me) · [Демо](https://know-me-nine.vercel.app/)
+
+---
+
+## 🎯 Профессиональные интересы
+
+Архитектура frontend-приложений · React / Next.js · Web Performance · TypeScript · Browser APIs · Developer Experience · AI-assisted Development
+
+**Открыт к предложениям по удалённой frontend-разработке на React / Next.js / TypeScript.**
+
+📩 [Написать в Telegram](https://t.me/anflame)
